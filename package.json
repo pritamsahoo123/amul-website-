@@ -1,0 +1,10 @@
+{
+  "name": "amul-kool-gold-scroll-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scroll-driven 240-frame canvas showcase for Amul Kool Gold — Exotic Rose Flavour.",
+  "scripts": {
+    "dev": "npx --yes serve . -l 5500",
+    "start": "npx --yes serve . -l 5500"
+  }
+}
